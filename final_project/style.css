@@ -1,0 +1,311 @@
+@font-face {
+    font-family: "Pixelify Sans";
+    src: url("fonts/PixelifySans-VariableFont_wght.ttf");
+    font-weight: 400 700;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: "Pixelify Sans", sans-serif;
+    margin: 5%;
+}
+
+h1 {
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 48px;
+    font-weight: 500;
+}
+
+h2 {
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 26px;
+}
+
+p {
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+header p {
+    color: #22c55e;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #005624;
+    padding: 10px 15px;
+    gap: 20px;
+}
+
+nav span {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.nav-links {
+    display: flex;
+    gap: 10px;
+}
+
+.assessment-button {
+    display: inline-block;
+    background-color: #005c29;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    font-size: 20px;
+}
+
+.assessment-button:hover {
+    background-color: #008538;
+}
+
+nav a {
+    font-size: 20px;
+    padding: 5px 10px;
+    text-decoration: underline;
+}
+
+nav a:link {
+    color: white;
+}
+
+nav a:visited {
+    color: white;
+}
+
+nav a:hover {
+    background-color: #008538;
+}
+
+nav a:active {
+    background-color: #003d1b;
+}
+
+footer {
+    border-top: 1px solid #005c29;
+    margin-top: 40px;
+}
+
+footer p {
+    font-size: 14px;
+    color: #aaaaaa;
+}
+.categories {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+}
+
+.categories img {
+    width: 120px;
+    height: auto;
+    max-width: 100%;
+    margin-bottom: 20px;
+}
+
+.categories div {
+    background-color: #002610;
+    text-align: center;
+}
+
+.categories h3 {
+    background-color: #005624;
+    padding: 12px;
+    margin: 0;
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 22px;
+}
+
+.categories p {
+    padding: 15px;
+    margin: 0;
+}
+
+.information {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.information p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+video {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+}
+
+/* Resources page */
+
+.resources {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.suggestions h2 {
+    background-color: #005624;
+    padding: 12px;
+    font-size: 22px;
+    margin-top: 0;
+}
+
+.suggestions ul {
+    margin-bottom: 35px;
+}
+
+.suggestions li {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+aside {
+    background-color: #002610;
+    padding: 20px;
+    text-align: center;
+}
+
+aside h2 {
+    font-size: 22px;
+}
+
+aside img {
+    display: block;
+    margin: 25px auto 10px;
+    width: 120px;
+    max-width: 100%;
+    height: auto;
+}
+
+aside a {
+    font-size: 18px;
+}
+
+aside a:link {
+    color: white;
+}
+
+aside a:visited {
+    color: #a7f3d0;
+}
+
+aside a:hover {
+    color: #22c55e;
+}
+
+aside a:active {
+    color: #86efac;
+} 
+
+@media (max-width: 768px) {
+
+    .categories {
+        grid-template-columns: 1fr;
+    }
+
+    .information {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .resources {
+    grid-template-columns: 1fr;
+    }
+
+    .suggestions li {
+    font-size: 16px;
+    }
+
+    aside {
+    padding: 15px;
+    }
+
+    .results {
+    flex-direction: column;
+    text-align: center;
+    }
+
+}
+
+/* Assessment page */
+
+.assessment h2 {
+    color: #22c55e;
+    font-size: 30px;
+}
+
+.assessment p {
+    color: #22c55e;
+}
+
+.assessment h3 {
+    background-color: #005624;
+    padding: 12px;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.assessment label {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.assessment input {
+    accent-color: #22c55e;
+}
+
+.results {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.results img {
+    width: 150px;
+    height: auto;
+    max-width: 100%;
+}
+
+.image-credit {
+    font-size: 12px;
+    color: #aaaaaa;
+    margin-top: 5px;
+}
